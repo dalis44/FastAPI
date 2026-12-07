@@ -1,0 +1,100 @@
+# FastAPI Learning Notes
+
+## Environment Setup
+
+Create and activate a virtual environment:
+
+python -m venv .venv
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+.\.venv\Scripts\Activate.ps1
+
+Install FastAPI and dependencies:
+
+pip install "fastapi[standard]"
+pip install sqlalchemy
+
+Start the local development server:
+
+fastapi dev
+
+--------------------------------------------------
+
+## FastAPI Request Bodies
+
+To create a POST request body, we use Pydantic data models.
+
+Pydantic is a Python library used for:
+- Data validation
+- Type checking
+- Defining request and response schemas
+
+--------------------------------------------------
+
+## SQLAlchemy
+
+SQLAlchemy is an ORM (Object Relational Mapper) that:
+- Maps database tables to Python classes
+- Maps table rows to Python objects
+- Allows database operations using Python code instead of raw SQL
+
+--------------------------------------------------
+
+## Project Structure
+
+A basic FastAPI project requires a main.py file, which serves as the application's entry point.
+
+--------------------------------------------------
+
+## SQLite Viewer for VS Code
+
+Install the SQLite Viewer extension to visualize SQLite databases directly in VS Code.
+
+--------------------------------------------------
+
+## Password Hashing
+
+pip install passlib
+pip install "bcrypt==4.0.1"
+
+These packages are commonly used to securely hash user passwords.
+
+--------------------------------------------------
+
+## Database Relationships
+
+When connecting one table/model to another, use a Foreign Key.
+
+Example:
+Seller.id -> Product.seller_id
+
+--------------------------------------------------
+
+## API Documentation
+
+Swagger UI:
+http://127.0.0.1:8000/documentationclickhere
+
+ReDoc:
+http://127.0.0.1:8000/redoc
+
+--------------------------------------------------
+
+## Useful Commands
+
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install "fastapi[standard]"
+pip install sqlalchemy
+pip install passlib
+pip install "bcrypt==4.0.1"
+fastapi dev
+
+
+
+use-> pip install "python-jose[cryptography]"    to install library for using JWT token
+After that we will generate  a secret key which is in fact a long string of characters and numbers
+python -c "import secrets; print(secrets.token_hex(32))"     in cmd terminal or VSC terminal (but not from Virtual environment if it is not installed there)
+
+--------------------------------------------------
+install : pip install python-multipart
+and from swaggerUI click on locker icon from along the GET  HTTP method

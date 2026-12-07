@@ -1,0 +1,24 @@
+{
+  "user": {
+    "username": "Eugen",
+    "email": "eugen@yahoo.com"
+  },
+  "product": {
+    "name": "phone",
+    "price": 1000,
+    "discount":20,
+    "discounted_price": 0
+  }
+}
+
+---------------- Nesting Python data types in a Model
+{
+  "name": "Iphone",
+  "price": 1000,
+  "discount": 20,
+  "discounted_price": 0,
+  "ExList": ["ph","ph","ph"],
+  "Tags": ["Phones","Electronics","Electronics"]
+}
+
+---------------- Nesting Pydantic Models
